@@ -12,7 +12,7 @@ Lecture practice scripts and Problem Set 3 solutions covering runtime errors, `t
 
 ## How to Run
 ```bash
-python problem_set03/fuel.py
+python3 problem_set03/fuel.py
 ```
 
 ## Example Output
