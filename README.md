@@ -8,7 +8,6 @@ Lecture practice scripts and Problem Set 3 solutions covering runtime errors, `t
   - `taqueria.py` — Tracks a running total of menu orders until `Ctrl+D` (`EOFError`).
   - `grocery.py` — Builds a sorted, uppercase grocery list with item counts from user input.
   - `outdated.py` — Converts `MM/DD/YYYY` and `Month D, YYYY` dates into `YYYY-MM-DD` (ISO 8601) format.
-  -   - `emoji.py` — Converts text emoji codes and aliases into Unicode emojis.
 
 ## How to Run
 ```bash
